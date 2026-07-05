@@ -1,16 +1,104 @@
-# React + Vite
+# GEN-AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a full-stack AI interview preparation platform with a React frontend and a Node.js backend.
 
-Currently, two official plugins are available:
+## Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Frontend: React + Vite
+- Backend: Node.js + Express + MongoDB
 
-## React Compiler
+## Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Make sure you have installed:
 
-## Expanding the ESLint configuration
+- Node.js (recommended: 18 or higher)
+- npm
+- MongoDB database
+- A Google GenAI API key
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Clone and Install
+
+```bash
+git clone https://github.com/gauravjr10/GEN-AI.git
+cd GEN-AI
+```
+
+### Backend setup
+
+```bash
+cd Backend
+npm install
+```
+
+Create a `.env` file inside the Backend folder:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRETS=your_secret_key
+GOOGLE_GENAI_API_KEY=your_google_genai_key
+```
+
+Start the backend:
+
+```bash
+npm run dev
+```
+
+### Frontend setup
+
+```bash
+cd ../Frontend
+npm install
+npm run dev
+```
+
+The frontend will start on a Vite dev server and the backend will run on port 3000.
+
+## How to Run the Project
+
+### 1. Start the backend
+
+Open a terminal in the Backend folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
+The backend will start on port 3000.
+
+### 2. Start the frontend
+
+Open another terminal in the Frontend folder and run:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the local Vite URL shown in the terminal.
+
+### 3. Environment setup
+
+Create a `.env` file in the Backend folder with:
+
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRETS=your_secret_key
+GOOGLE_GENAI_API_KEY=your_google_genai_key
+```
+
+## Recommended .gitignore
+
+```gitignore
+node_modules/
+.env
+dist/
+.vite/
+```
+
+## Notes
+
+- The backend requires a valid MongoDB connection string.
+- The AI features depend on the Google GenAI API key.
+- If you want, you can later add deployment steps for Vercel, Render, or Railway.
