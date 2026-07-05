@@ -1,0 +1,140 @@
+{
+  "_id": {
+    "$oid": "6a33ab2721e0e9858939c25f"
+  },
+  "matchScore": 78,
+  "technicalQuestions": [
+    {
+      "question": "Can you elaborate on your experience with React Hooks? Provide an example of how you've used useState and useEffect in one of your projects.",
+      "intention": "To assess the candidate's practical understanding and application of fundamental React Hooks, especially given their project experience.",
+      "answer": "The candidate should describe how they've managed component state with `useState` and handled side effects like data fetching or DOM manipulations with `useEffect`, referencing their Myntra Clone or Online Post Generator projects. They should demonstrate an understanding of their purpose and basic usage."
+    },
+    {
+      "question": "The job description mentions 'Good knowledge of JavaScript (ES6+)'. Can you explain a few ES6+ features you've found particularly useful in your projects and why?",
+      "intention": "To gauge the candidate's understanding and application of modern JavaScript features beyond basic syntax, showing they keep up with language enhancements.",
+      "answer": "The candidate should discuss features like arrow functions, destructuring, template literals, `let`/`const` block scoping, or Promises/async/await, explaining their benefits in terms of code readability, maintainability, or functionality within their projects."
+    },
+    {
+      "question": "Your projects involve integrating with APIs (Dummy API, OpenWeatherMap API). Describe the process you followed for fetching data from these APIs and how you handled potential errors or loading states in your React application.",
+      "intention": "To understand the candidate's experience with asynchronous operations, API integration patterns, and basic error handling/user experience considerations in a frontend context.",
+      "answer": "The candidate should explain using `fetch` or `axios` (if used), managing loading indicators (e.g., a loading spinner), displaying error messages to the user, and updating component state based on different API response scenarios (success, error, pending)."
+    },
+    {
+      "question": "The job requires familiarity with Git and GitHub. Can you describe your experience using these tools for version control, perhaps in a personal project or during your studies?",
+      "intention": "To determine the candidate's foundational knowledge of version control systems, which is a crucial and required skill for collaboration in development teams.",
+      "answer": "The candidate should describe basic Git commands like `git clone`, `git add`, `git commit`, `git push`, and `git pull`. Mentioning how they use GitHub for hosting repositories, managing code versions, or collaborating (even if just with themselves) would be a plus."
+    },
+    {
+      "question": "You mentioned 'Node.Js(Learning Phase)' in your skills, and it's listed as a preferred skill. What have you learned so far, and what are you most interested in building with Node.js?",
+      "intention": "To understand the extent of their learning in a preferred skill and assess their enthusiasm and proactive approach to expanding their full-stack capabilities.",
+      "answer": "The candidate should describe basic Node.js concepts they've explored, such as setting up a simple server, handling routes, or working with modules. They should express interest in specific backend functionalities like building REST APIs, connecting to databases, or server-side rendering."
+    }
+  ],
+  "behavioralQuestions": [
+    {
+      "question": "Tell me about a time you faced a significant technical challenge in one of your projects (e.g., Myntra Clone, Weather Report Generator). How did you approach it, and what was the outcome?",
+      "intention": "To assess the candidate's problem-solving skills, resilience, debugging process, and ability to learn from difficulties.",
+      "answer": "The candidate should describe a specific technical hurdle, the steps they took to troubleshoot and resolve it (e.g., debugging tools, researching documentation, seeking advice), and the eventual successful outcome or the key lessons they learned from the experience."
+    },
+    {
+      "question": "You mentioned being part of the college Job fest team and a competitive football team. Can you describe a situation where your teamwork and communication skills were crucial to achieving a goal?",
+      "intention": "To evaluate teamwork, communication, and collaboration skills through real-world examples outside of direct coding, showcasing their soft skills.",
+      "answer": "The candidate should provide an example from either experience, highlighting their role in a team, how they communicated effectively with others (e.g., delegating tasks, resolving disagreements, sharing information), and how their collective effort led to a successful outcome."
+    },
+    {
+      "question": "As a junior developer, continuous learning is essential. Can you share an example of a new technology or concept you've recently learned or are currently learning (besides Node.js), and what motivated you to pursue it?",
+      "intention": "To gauge the candidate's initiative, curiosity, and commitment to professional growth and staying updated with industry trends.",
+      "answer": "The candidate should discuss a technology, framework, or concept they've recently explored (e.g., a new CSS framework, a testing library, design patterns), explaining their motivation (e.g., curiosity, project need, career aspiration) and the resources they used for learning."
+    }
+  ],
+  "skillGaps": [
+    {
+      "skill": "Git and GitHub proficiency for collaborative development workflows",
+      "severity": "medium"
+    },
+    {
+      "skill": "Node.js and Express.js for backend development",
+      "severity": "medium"
+    },
+    {
+      "skill": "MongoDB or other database management systems",
+      "severity": "medium"
+    },
+    {
+      "skill": "Understanding and application of software development best practices (e.g., testing, modularity, clean code)",
+      "severity": "low"
+    }
+  ],
+  "preparationPlan": [
+    {
+      "day": 1,
+      "focus": "Strengthen React.js & JavaScript Fundamentals",
+      "tasks": [
+        "Review advanced React Hooks (useContext, useRef, useReducer) and their use cases.",
+        "Practice writing clean, modular, and performant React components.",
+        "Solve advanced JavaScript problems on platforms like LeetCode or HackerRank, focusing on ES6+ features."
+      ],
+      "_id": {
+        "$oid": "6a33ab2721e0e9858939c260"
+      }
+    },
+    {
+      "day": 2,
+      "focus": "Master Version Control with Git & GitHub",
+      "tasks": [
+        "Complete an in-depth online tutorial on Git branching strategies (e.g., Git Flow, GitHub Flow).",
+        "Practice collaborating on a small project using GitHub (forking, pull requests, code reviews, resolving conflicts).",
+        "Familiarize yourself with `.gitignore` files and common Git commands for history management (rebase, revert)."
+      ],
+      "_id": {
+        "$oid": "6a33ab2721e0e9858939c261"
+      }
+    },
+    {
+      "day": 3,
+      "focus": "Introduction to Node.js & Express.js Backend",
+      "tasks": [
+        "Build a simple REST API with Node.js and Express.js, covering GET, POST, PUT, and DELETE routes.",
+        "Understand middleware, routing, and handling different request types.",
+        "Explore basic error handling and validation in an Express.js application."
+      ],
+      "_id": {
+        "$oid": "6a33ab2721e0e9858939c262"
+      }
+    },
+    {
+      "day": 4,
+      "focus": "Database Integration with MongoDB",
+      "tasks": [
+        "Set up a local MongoDB instance or use MongoDB Atlas (cloud database).",
+        "Learn basic MongoDB CRUD operations using the Mongo Shell or a Node.js driver (e.g., Mongoose).",
+        "Integrate MongoDB with your Express.js API to store and retrieve data from the frontend."
+      ],
+      "_id": {
+        "$oid": "6a33ab2721e0e9858939c263"
+      }
+    },
+    {
+      "day": 5,
+      "focus": "Full-Stack Project & Behavioral Prep",
+      "tasks": [
+        "Combine your React frontend with your Node.js/Express.js backend and MongoDB to create a simple full-stack application (e.g., a simple To-Do list with persistence).",
+        "Research common software development best practices (e.g., DRY principle, KISS principle, SOLID principles in a JS context, basic testing concepts).",
+        "Practice answering behavioral questions using the STAR method, focusing on teamwork, problem-solving, and adaptability."
+      ],
+      "_id": {
+        "$oid": "6a33ab2721e0e9858939c264"
+      }
+    }
+  ],
+  "user": {
+    "$oid": "6a292b1c60325b6d2203d523"
+  },
+  "createdAt": {
+    "$date": "2026-06-18T08:24:07.881Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-18T08:24:07.881Z"
+  },
+  "__v": 0
+}

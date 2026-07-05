@@ -1,0 +1,12 @@
+require("dotenv").config()
+const app = require("./src/app")
+const connectToDb=require("./src/config/database")
+const {resume, selfDescription,jobDescription} = require("./src/services/temp")
+const generateInterviewReport = require("./src/services/ai.service")
+const dns =require("dns")
+dns.setServers(["1.1.1.1","0.0.0.0"])
+// generateInterviewReport({resume, selfDescription,jobDescription})
+connectToDb()
+app.listen(3000,()=>{
+console.log("server has Started")
+})
